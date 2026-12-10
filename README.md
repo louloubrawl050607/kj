@@ -1,1 +1,2 @@
-jeu en developement pour numworks donc mise a jours regulière
+jeu en développement pour numworks donc mise a jours régulière.
+pour installer brancher votre numworks sur votre appareil et aller sur "https://my.numworks.com/apps" connecter votre numworks et déposer le fichier cliquer sur installer et attendez la fin du téléchargement.
